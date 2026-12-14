@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="DevTio builds thoughtful websites, dependable backends, APIs, and data solutions for growing businesses."
+    />
+    <meta name="theme-color" content="#f7f8f4" />
+    <title>DevTio — Digital solutions, built with care</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav shell" aria-label="Main navigation">
+        <a class="brand" href="#home" aria-label="DevTio home">
+          <span class="brand-mark" aria-hidden="true">D<span>.</span></span>
+          <span>DevTio</span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
+          <span class="sr-only">Toggle navigation</span>
+          <span></span><span></span>
+        </button>
+        <div class="nav-links" id="nav-links">
+          <a href="#services">Services</a>
+          <a href="#work">Selected work</a>
+          <a href="#about">About</a>
+          <button class="button button-small button-dark" type="button" data-open-request>
+            Start a project <span aria-hidden="true">↗</span>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero shell" id="home">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> INDEPENDENT DIGITAL STUDIO</div>
+          <h1>Good ideas deserve <span>great engineering.</span></h1>
+          <p class="hero-intro">
+            DevTio turns complex challenges into clear, reliable digital solutions — from your first
+            website to the systems behind your business.
+          </p>
+          <div class="hero-actions">
+            <button class="button button-primary" type="button" data-open-request>
+              Request a service <span aria-hidden="true">↗</span>
+            </button>
+            <a class="text-link" href="#work">Explore my work <span aria-hidden="true">↓</span></a>
+          </div>
+          <div class="hero-proof">
+            <span class="proof-icon" aria-hidden="true">✳</span>
+            <span>Practical thinking. Thoughtful builds. No unnecessary complexity.</span>
+          </div>
+        </div>
+        <div class="hero-art" aria-label="A preview of a clean digital workspace">
+          <div class="art-glow"></div>
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="dashboard-card">
+            <div class="dashboard-top">
+              <span class="window-dots"><i></i><i></i><i></i></span>
+              <span class="mono-label">DEV / OVERVIEW</span>
+              <span class="live-indicator"><i></i> LIVE</span>
+            </div>
+            <div class="dashboard-heading">
+              <span class="mono-label">SYSTEM STATUS</span>
+              <span class="status-value">Everything is connected<span>.</span></span>
+            </div>
+            <div class="chart-wrap">
+              <div class="chart-labels"><span>A BETTER WAY TO BUILD</span><span>STEADY</span></div>
+              <svg class="chart" viewBox="0 0 440 150" fill="none" role="img" aria-label="Decorative upward performance chart">
+                <path d="M1 126.5H439M1 83.5H439M1 40.5H439" stroke="#E7EBE6" stroke-dasharray="3 5"/>
+                <path d="M2 118C32 112 37 89 66 98S106 113 128 81 163 76 185 87 221 103 244 62 282 68 304 49 340 66 363 32 399 48 438 17V149H2V118Z" fill="url(#chart-fill)"/>
+                <path d="M2 118C32 112 37 89 66 98S106 113 128 81 163 76 185 87 221 103 244 62 282 68 304 49 340 66 363 32 399 48 438 17" stroke="#2B967D" stroke-width="3" stroke-linecap="round"/>
+                <circle cx="438" cy="17" r="5" fill="#F7F8F4" stroke="#2B967D" stroke-width="3"/>
+                <defs><linearGradient id="chart-fill" x1="220" y1="17" x2="220" y2="149" gradientUnits="userSpaceOnUse"><stop stop-color="#7CC7AE" stop-opacity=".28"/><stop offset="1" stop-color="#7CC7AE" stop-opacity="0"/></linearGradient></defs>
+              </svg>
+              <div class="chart-ticks mono-label"><span>MON</span><span>TUE</span><span>WED</span><span>THU</span><span>FRI</span><span>SAT</span><span>SUN</span></div>
+            </div>
+            <div class="dashboard-stats">
+              <div><span class="stat-caption">APIS</span><strong>Ready</strong></div>
+              <div><span class="stat-caption">DATA</span><strong>Clear</strong></div>
+              <div><span class="stat-caption">DELIVERY</span><strong>Built</strong></div>
+            </div>
+          </div>
+          <div class="floating-chip chip-code"><span class="chip-icon">{ }</span><span>Built to scale</span></div>
+          <div class="floating-chip chip-data"><span class="chip-icon">↗</span><span>Data, made clear</span></div>
+          <span class="art-caption mono-label">DESIGNED FOR WHAT'S NEXT</span>
+        </div>
+        <div class="hero-bottom">
+          <span class="mono-label">CAPABILITIES</span>
+          <div class="capability-list">
+            <span>Websites</span><b>·</b><span>Data</span><b>·</b><span>APIs</span><b>·</b><span>Backend</span><b>·</b><span>Databases</span>
+          </div>
+          <a href="#services" aria-label="See all services">↓</a>
+        </div>
+      </section>
+
+      <section class="services section-pad" id="services">
+        <div class="shell">
+          <div class="section-heading">
+            <div>
+              <div class="eyebrow"><span class="eyebrow-dot"></span> WHAT I CAN HELP WITH</div>
+              <h2>Solid solutions for<br />the work that matters.</h2>
+            </div>
+            <p>Whether you need a new digital presence or help untangling what's under the hood, let's make it work better.</p>
+          </div>
+          <div class="service-grid">
+            <article class="service-card">
+              <span class="service-number">01</span><span class="service-icon icon-web" aria-hidden="true">↗</span>
+              <h3>Website development</h3><p>Fast, responsive websites that make a great first impression and turn visitors into customers.</p>
+              <span class="service-tags">DESIGN · DEVELOPMENT</span>
+            </article>
+            <article class="service-card">
+              <span class="service-number">02</span><span class="service-icon icon-data" aria-hidden="true">⌁</span>
+              <h3>Data cleaning</h3><p>Reliable, usable data through careful validation, transformation, deduplication, and cleanup.</p>
+              <span class="service-tags">QUALITY · AUTOMATION</span>
+            </article>
+            <article class="service-card">
+              <span class="service-number">03</span><span class="service-icon icon-server" aria-hidden="true">▤</span>
+              <h3>Servers &amp; infrastructure</h3><p>Thoughtful server setup, deployment, and maintenance designed for stability and growth.</p>
+              <span class="service-tags">DEPLOYMENT · RELIABILITY</span>
+            </article>
+            <article class="service-card">
+              <span class="service-number">04</span><span class="service-icon icon-api" aria-hidden="true">⌘</span>
+              <h3>API development</h3><p>Secure, well-structured APIs that help your applications and services work together.</p>
+              <span class="service-tags">INTEGRATION · API</span>
+            </article>
+            <article class="service-card">
+              <span class="service-number">05</span><span class="service-icon icon-backend" aria-hidden="true">⌗</span>
+              <h3>Backend systems</h3><p>Dependable business logic and backend services built to keep everything running smoothly.</p>
+              <span class="service-tags">ARCHITECTURE · AUTOMATION</span>
+            </article>
+            <article class="service-card">
+              <span class="service-number">06</span><span class="service-icon icon-database" aria-hidden="true">◉</span>
+              <h3>Database design</h3><p>Well-designed data foundations with sensible structure, performance, and integrity.</p>
+              <span class="service-tags">MODELING · PERFORMANCE</span>
+            </article>
+            <article class="service-card">
+              <span class="service-number">07</span><span class="service-icon icon-visual" aria-hidden="true">▥</span>
+              <h3>Data visualization</h3><p>Clear dashboards and visual stories that help you understand what your data is saying.</p>
+              <span class="service-tags">DASHBOARDS · INSIGHTS</span>
+            </article>
+            <article class="service-card">
+              <span class="service-number">08</span><span class="service-icon icon-recovery" aria-hidden="true">⟲</span>
+              <h3>Data recovery</h3><p>Careful assessment and recovery support to help restore access to important data.</p>
+              <span class="service-tags">ASSESSMENT · RESTORE</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="work section-pad" id="work">
+        <div class="shell">
+          <div class="section-heading work-heading">
+            <div>
+              <div class="eyebrow"><span class="eyebrow-dot"></span> OPEN SOURCE &amp; PROJECTS</div>
+              <h2>Work in the open.<br /><span>Built with purpose.</span></h2>
+            </div>
+            <p>Explore projects and the technologies behind them, pulled directly from my public GitHub repositories.</p>
+          </div>
+          <div class="repo-toolbar">
+            <div class="repo-label"><span class="repo-pulse"></span><span id="repo-status">@JOHNNY-HUB-BEEP / FEATURED PUBLIC PROJECTS</span></div>
+            <a class="text-link github-link" id="github-profile-link" href="https://github.com/Johnny-hub-beep" target="_blank" rel="noreferrer">Visit GitHub <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="repo-grid" id="repo-grid" aria-live="polite">
+            <div class="repo-empty">
+              <span class="empty-mark" aria-hidden="true">&lt;/&gt;</span>
+              <h3>Loading featured projects.</h3>
+              <p>Showing public projects from Johnny-hub-beep on GitHub.</p>
+            </div>
+          </div>
+          <div class="toolkit">
+            <div class="toolkit-heading">
+              <div><span class="eyebrow"><span class="eyebrow-dot"></span> TECHNOLOGIES IN MY REPOSITORIES</span><h3>The tools behind the work.</h3></div>
+              <p>Languages and data tools found across my public projects.</p>
+            </div>
+            <div class="technology-list" id="technology-list" aria-label="Technologies used in public GitHub repositories"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="about section-pad" id="about">
+        <div class="shell about-inner">
+          <div class="about-mark" aria-hidden="true"><span>D</span><i></i><i></i><i></i></div>
+          <div class="about-copy">
+            <div class="eyebrow"><span class="eyebrow-dot"></span> A LITTLE ABOUT DEV TIO</div>
+            <h2>Thoughtful work.<br />Built around <span>your goals.</span></h2>
+            <p>DevTio is an independent digital services business focused on making technology useful, understandable, and dependable. Every project starts with listening, clear communication, and a plan that fits.</p>
+            <button class="text-link" type="button" data-open-request>Let's talk about your project <span aria-hidden="true">↗</span></button>
+          </div>
+          <div class="about-aside">
+            <div class="aside-line"><span>01</span><p>Understand the real problem</p></div>
+            <div class="aside-line"><span>02</span><p>Choose the right-sized solution</p></div>
+            <div class="aside-line"><span>03</span><p>Build with care, keep it clear</p></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta-section">
+        <div class="shell cta-inner">
+          <div>
+            <div class="eyebrow eyebrow-light"><span class="eyebrow-dot"></span> HAVE SOMETHING IN MIND?</div>
+            <h2>Let's make it<br /><span>work beautifully.</span></h2>
+          </div>
+          <div class="cta-action">
+            <p>Tell me what you're working on. I'll get back to you and we can figure out the right next step.</p>
+            <button class="button button-light" type="button" data-open-request>Request a service <span aria-hidden="true">↗</span></button>
+            <a href="mailto:johnnyjacquet301@gmail.com">johnnyjacquet301@gmail.com</a>
+          </div>
+          <span class="cta-decoration" aria-hidden="true">D<span>.</span></span>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="shell footer-inner">
+        <a class="brand footer-brand" href="#home"><span class="brand-mark" aria-hidden="true">D<span>.</span></span><span>DevTio</span></a>
+        <span class="footer-caption">INDEPENDENT DIGITAL SERVICES</span>
+        <div class="footer-links"><a href="#services">Services</a><a href="#work">Work</a><a href="mailto:johnnyjacquet301@gmail.com">Email</a></div>
+        <span class="copyright">© <span id="year"></span> DevTio</span>
+      </div>
+    </footer>
+
+    <dialog class="request-dialog" id="request-dialog" aria-labelledby="dialog-title">
+      <div class="dialog-top">
+        <a class="brand" href="#home"><span class="brand-mark" aria-hidden="true">D<span>.</span></span><span>DevTio</span></a>
+        <button class="dialog-close" type="button" aria-label="Close request form">×</button>
+      </div>
+      <div class="dialog-content">
+        <div class="eyebrow"><span class="eyebrow-dot"></span> PROJECT INQUIRY</div>
+        <h2 id="dialog-title">Tell me what<br />you have in mind.</h2>
+        <p class="dialog-intro">Share a few details and I'll get back to you. This will open a pre-filled email in your mail app.</p>
+        <form id="request-form">
+          <div class="form-row">
+            <label>Your name<input name="name" autocomplete="name" placeholder="Jane Smith" required /></label>
+            <label>Your email<input name="email" type="email" autocomplete="email" placeholder="jane@company.com" required /></label>
+          </div>
+          <label>What can I help with?
+            <select name="service" required>
+              <option value="" disabled selected>Select a service</option>
+              <option>Website development</option><option>Data cleaning</option><option>Servers &amp; infrastructure</option>
+              <option>API development</option><option>Backend systems</option><option>Database design</option>
+              <option>Data visualization</option><option>Data recovery</option><option>Something else</option>
+            </select>
+          </label>
+          <label>A little about your project<textarea name="message" rows="4" placeholder="What are you looking to build, fix, or improve?" required></textarea></label>
+          <button class="button button-primary form-submit" type="submit">Continue to email <span aria-hidden="true">↗</span></button>
+          <p class="form-footnote">No pressure, no commitment — just a conversation.</p>
+        </form>
+      </div>
+    </dialog>
+    <div class="dialog-backdrop" id="dialog-backdrop" hidden></div>
+  </body>
+</html>
