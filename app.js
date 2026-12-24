@@ -90,20 +90,19 @@ navLinks.querySelectorAll("a").forEach((link) => {
   });
 });
 
-requestForm.addEventListener("submit", (event) => {
-  event.preventDefault();
-  if (!requestForm.reportValidity()) return;
+// requestForm.addEventListener("submit", (event) => {
+//   event.preventDefault();
+//   if (!requestForm.reportValidity()) return;
 
-  const formData = new FormData(requestForm);
-  const subject = `DevTio service inquiry — ${formData.get("service")}`;
-  const body = [
-    `Name: ${formData.get("name")}`,
-    `Email: ${formData.get("email")}`,
-    `Service: ${formData.get("service")}`,
-    "",
-    String(formData.get("message")),
-  ].join("\n");
-  window.location.href = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+requestForm.addEventListener("submit", async (event) => {
+event.preventDefault();
+if (!requestForm.reportValidity()) return;
+const d = new FormData(requestForm);
+d.append("access_key", "6aa419e8-198b-4465-9d4f-69662cec8b37");
+d.append("subject", "Devtio service request");
+const r = await fetch("https://api.web3forms.com/submit", {method:"POST", body:d});
+if (r.ok) { alert("Request sent! We'll get back to you."); requestForm.reset(); closeRequestDialog(); }
+else alert("Something went wrong. Call (678) 756-7043");
 });
 
 function escapeHtml(value) {
